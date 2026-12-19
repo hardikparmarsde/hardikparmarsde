@@ -18,12 +18,6 @@ A notebook where several people can write in the same document at once. It keeps
 
 `Next.js` `TypeScript` `Yjs` `Tiptap` `IndexedDB` `Playwright`
 
-### LinkSphere · [app](https://github.com/hardikparmarsde/social-media-app) · [API](https://github.com/hardikparmarsde/social-media-api) · [live](https://social-media-app-ochre-gamma.vercel.app)
-
-A social media app with sign-up, a feed and posts. I built both the React app and the Express API behind it.
-
-`React` `Redux` `Node.js` `Express` `MongoDB` `JWT`
-
 ## Contact
 
 I'm open to **full stack and frontend roles**. The best way to reach me is [LinkedIn](https://linkedin.com/in/hardik-parmar-9a51b3183). You can see more of my work on my [portfolio](https://my-portfolio-phi-pied-15.vercel.app).
